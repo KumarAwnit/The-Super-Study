@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix India Exam Hub",
+  "description": "India Exam Hub - Built by Awnit Sharma. Comprehensive learning platform for competitive exam prep across India with video lectures, PDF notes, mock tests, and student portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
